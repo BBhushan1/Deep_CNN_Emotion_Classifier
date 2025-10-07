@@ -43,7 +43,7 @@ A **high-performance convolutional neural network (CNN)** for multiclass image c
 
 ```bash
 # Clone repository
-git clone https://github.com/BBhushan1/Multi-Class.git
+git clone https://github.com/BBhushan1/Deep_CNN_Emotion_Classifier.git
 cd Multi-Class
 
 ```
