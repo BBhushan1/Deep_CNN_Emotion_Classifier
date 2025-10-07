@@ -1,6 +1,6 @@
 # 🧠 Deep Learning for Facial Expression Classification
 
-A **high-performance convolutional neural network (CNN)** for multiclass image classification, achieving **over 90% validation accuracy** through a **custom architecture** and **comprehensive data augmentation** strategies.
+A **high-performance convolutional neural network (CNN)** for Emotion classification, achieving **over 90% validation accuracy** through a **custom architecture** and **comprehensive data augmentation** strategies.
 
 ---
 
