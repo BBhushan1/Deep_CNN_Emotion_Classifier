@@ -44,7 +44,7 @@ A **high-performance convolutional neural network (CNN)** for Emotion classifica
 ```bash
 # Clone repository
 git clone https://github.com/BBhushan1/Deep_CNN_Emotion_Classifier.git
-cd Multi-Class
+cd Deep_CNN_Emotion_Classifier
 
 ```
 
